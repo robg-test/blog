@@ -73,11 +73,3 @@ var GrugAutomationData = models.BlogMeta{
 	ImageUri:    uri + "images/grug-automation/grug-automation.webp",
 	Published:   date(2026, 5, 4),
 }
-
-var QuietSkillsData = models.BlogMeta{
-	Description: "Getting production systems started and running.",
-	Url:         uri + "blog/quiet-skills",
-	Title:       "Skills for New Production Systems",
-	ImageUri:    uri + "images/quiet-skills/docs.webp",
-	Published:   date(2026, 5, 9),
-}

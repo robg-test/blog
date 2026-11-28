@@ -119,7 +119,6 @@ type rssFeed struct {
 
 func serveRSS(w http.ResponseWriter, r *http.Request) {
 	posts := []models.BlogMeta{
-		static.QuietSkillsData,
 		static.GrugAutomationData,
 		static.PerformanceWorkshop,
 		static.IsCopilotADudData,
@@ -250,8 +249,6 @@ func setupBlogHandler(router *chi.Mux) {
 			blog = blogs.IsCopilotADud(theme)
 		case "perf-workshop":
 			blog = blogs.PerformanceWorkshop(theme)
-		case "quiet-skills":
-			blog = blogs.QuietSkillsBlog(theme)
 		}
 
 		templ.Handler(blog).ServeHTTP(w, r)

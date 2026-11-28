@@ -5,21 +5,14 @@ import "github.com/robgtest/blog/internal/static"
 templ BlogLibrary() {
 	<div class="w-3/4 mx-auto grid justify-center gap-4 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5">
 		<div class="md:col-span-2 lg:col-span-3 xl:col-span-3 2xl:col-span-3">
-			@FeaturedCard(static.QuietSkillsData.Title,
-				static.QuietSkillsData.Description,
-				"/images/quiet-skills/docs.webp",
-				static.QuietSkillsData.Url,
-				"5",
-				"Opinion",
-				static.QuietSkillsData.Published.Format("Jan 2, 2006"))
+			@FeaturedCard(static.PerformanceWorkshop.Title,
+				static.PerformanceWorkshop.Description,
+				"/images/perf-workshop/answer-u.webp",
+				static.PerformanceWorkshop.Url,
+				"30",
+				"Guide",
+				static.PerformanceWorkshop.Published.Format("Jan 2, 2006"))
 		</div>
-		@Card(static.PerformanceWorkshop.Title,
-			static.PerformanceWorkshop.Description,
-			"/images/perf-workshop/answer-u.webp",
-			static.PerformanceWorkshop.Url,
-			"30",
-			"Guide",
-			static.PerformanceWorkshop.Published.Format("Jan 2, 2006"))
 		@Card(static.ToBeSteadyData.Title,
 			static.ToBeSteadyData.Description,
 			"/images/to-be-steady/to-be-steady.webp",
